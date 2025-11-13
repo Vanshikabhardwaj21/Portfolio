@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vanshika | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    .typewriter-text {
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      display: inline-block;
+      border-right: 2px solid transparent;
+    }
+
+    .cursor {
+      display: inline-block;
+      animation: blink 0.7s infinite;
+      font-size: 2.5rem;
+      color: #a270f3;
+      margin-left: 2px;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .intro-paragraph {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin: 1rem 0;
+      color: #e0e0e0;
+    }
+
+    .home-buttons {
+      margin-top: 1.5rem;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .home-buttons a {
+      text-decoration: none;
+      padding: 0.7rem 1.2rem;
+      background-color: #a270f3;
+      color: white;
+      font-weight: 500;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+
+    .home-buttons a:hover {
+      background-color: #8b5ce7;
+    }
+
+    @media (max-width: 768px) {
+      .typewriter-text {
+        font-size: 2rem;
+      }
+
+      .cursor {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+      <!-- Hamburger (Mobile only) -->
+      <button class="hamburger" onclick="toggleSidebar()">☰</button>
+
+<!-- Top Navigation Bar -->
+<nav id="sidebar" class="sidebar">
+  <div class="logo-area">
+    <h2 class="logo">Vanshika Bhardwaj</h2>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Technical Skills</a></li>
+    <li><a href="#hackathons">Hackathons</a></li>
+    <li><a href="#contact">Contact Me</a></li>
+  </ul>
+</nav>
+
+
+  <!-- Main Content -->
+  <main class="content">
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+      <div class="home-container">
+        <div class="home-image">
+          <img src="assets/images/developer.png" alt="Developer illustration" />
+        </div>
+        <div class="home-text">
+          <h2><span class="typewriter-text"></span><span class="cursor">|</span></h2>
+          <p class="intro-paragraph">
+            I am <strong>Vanshika</strong>, a curious and passionate developer with a love for building interactive applications and solving real-world problems. 
+            I enjoy working on diverse projects — from Android apps and dashboards to web design — and I’m always eager to learn and contribute.
+          </p>
+
+          <div class="home-buttons">
+            <a href="assets/resume.pdf" target="_blank" download>📄 Download Resume</a>
+            <a href="https://github.com/Vanshikabhardwaj21" target="_blank">💻 GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <!-- About Section -->
+    <section class="home" id="about">
+      <div class="section-heading">
+         <h2>About Me</h2>
+      </div>
+
+      <p class="bio-text">
+        I’m <strong>Vanshika Bhardwaj</strong>, currently pursuing a B.Tech in Information Technology from <strong>Rajiv Gandhi Institute of Petroleum Technology (RGIPT), Amethi</strong>.
+        With a CGPA of <strong>7.88</strong> and a passion for creative coding, I enjoy exploring new technologies, solving real-world problems, and building beautiful digital experiences.
+      </p>
+
+      <div class="about-cards">
+        <div class="card">
+          <h3>📚 CGPA</h3>
+          <p>7.88 / 10</p>
+        </div>
+        <div class="card">
+          <h3>💻 Total Projects</h3>
+          <p>3 Completed Projects</p>
+        </div>
+      </div>
+    </section>
+
+  <!-- Education Section -->
+    <section class="home" id="education">
+      <h2 class="section-title">Education</h2>
+
+      <div class="edu-block">
+        <span class="year">2023–2027</span>
+        <h3>Rajiv Gandhi Institute of Petroleum Technology, Jais, Amethi</h3>
+        <p><strong>B.Tech. in Information Technology</strong><br>CGPA: 7.88 / 10</p>
+      </div>
+
+      <div class="edu-block">
+        <span class="year">2023</span>
+        <h3>The Vivekanand School, Delhi</h3>
+        <p><strong>Senior Secondary – CBSE Board</strong><br>Percentage: 91.4%</p>
+      </div>
+
+      <div class="edu-block">
+        <span class="year">2021</span>
+        <h3>Holy Child School, Ghaziabad</h3>
+        <p><strong>Secondary – ICSE Board</strong><br>Percentage: 93%</p>
+      </div>
+    </section>
+
+
+  <!-- Projects Section -->
+    <section class="home" id="projects">
+      <h2>Projects</h2>
+
+      <div class="projects-grid">
+
+        <!-- Portfolio Website -->
+        <div class="project-card">
+          <h3><span class="icon">🌐</span> Personal Portfolio Website <span class="date-tag">§ Mar 2025</span></h3>
+          <p>A multi-page responsive website showcasing my personal profile, technical skills, education, achievements, and projects.</p>
+          <ul>
+            <li>Built with <strong>HTML, CSS, JavaScript</strong> featuring sidebar navigation and mobile responsiveness</li>
+            <li>Pages: Home, About, Education, Skills, Projects, Achievements, Contact</li>
+            <li>Features: dark mode theme, typing animation, animated skill cards, and interactive sidebar toggle</li>
+            <li>Consistent UI with custom cards, smooth transitions, and typing effect on home page</li>
+          </ul>
+          <div class="project-links">
+            <a href="index.html" class="btn-live" target="_blank">🔗 Live Demo</a>
+            <a href="https://github.com/vanshikabhardwaj" class="btn-github" target="_blank">💻 GitHub</a>
+          </div>
+        </div>
+
+        <!-- Fitness Tracker -->
+        <div class="project-card">
+          <h3><span class="icon">🏃‍♀️</span> Wellness 360 – Fitness Tracker App <span class="date-tag">§ Jan 2025</span></h3>
+          <p>An Android app that helps users monitor their physical wellness — steps, hydration, calories — with smart reminders and real-time tracking.</p>
+          <ul>
+            <li><strong>Technologies:</strong> Kotlin, Android Studio, Firebase, WorkManager, FCM</li>
+            <li>Step tracking, hydration notifications, goal reminders using background services</li>
+            <li>Synced user data with Firebase Realtime DB</li>
+            <li>Motivational quotes, animated progress bars, and clean Material Design interface</li>
+          </ul>
+        </div>
+
+        <!-- Cultural Vista -->
+        <div class="project-card">
+          <h3><span class="icon">📊</span> Cultural Vista – Cultural Tourism Dashboard <span class="date-tag">§ June 2025</span></h3>
+          <p>A collaborative Streamlit project visualizing Indian tourism trends and cultural heritage using real government datasets.</p>
+          <ul>
+            <li><strong>Team Project</strong> using Streamlit, Snowflake, Plotly, Pandas</li>
+            <li>Analyzed footfall and cultural richness using <strong>Journey_trends.py</strong></li>
+            <li>Built <strong>Insights_Dashboard.py</strong> for core layout + tabs</li>
+            <li>Performed tourism and culture analytics and pushed datasets to <strong>Snowflake</strong></li>
+            <li>Modular design + Git-based collaboration + deployed via Streamlit Share</li>
+          </ul>
+          <div class="project-links">
+            <a href=" https://culturevista-hsbdtsspw9nhsl53cbajza.streamlit.app/" class="btn-live" target="_blank">🔗 Live Demo</a>
+            <a href="https://github.com/team-leader-repo" class="btn-github" target="_blank">💻 GitHub</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+<!-- Hackathons Section -->
+    <section class="home" id="hackathons">
+      <h2>Hackathons</h2>
+
+      <div class="timeline">
+
+        <div class="achievement-card">
+          <div class="icon">🚀</div>
+          <div class="content-box">
+            <h3>Bharatiya Antariksh Hackathon</h3>
+            <div class="date">July 2024</div>
+            <p>Participated in the national-level space innovation hackathon focused on problem-solving for India's space tech challenges.</p>
+            <a href="assets/images/Bharatiya Antriksh.jpg" class="btn-certificate" target="_blank">Download Certificate</a>
+          </div>
+        </div>
+
+        <div class="achievement-card">
+          <div class="icon">🏆</div>
+          <div class="content-box">
+            <h3>Kode Kurrent Hackathon</h3>
+            <div class="date">March 2025</div>
+            <p>Ranked <strong>4th out of 20</strong> teams for creating an <strong>AI Trading Bot</strong>.</p>
+            <a href="#" class="btn-certificate" target="_blank">Download Certificate</a>
+          </div>
+        </div>
+
+        <div class="achievement-card">
+          <div class="icon">🌐</div>
+          <div class="content-box">
+            <h3>Snowflake Hackathon</h3>
+            <div class="date">June 2025</div>
+            <p>Built <strong>Cultural Vista</strong>, a data-driven tourism dashboard using Streamlit and Snowflake.</p>
+            
+          </div>
+        </div>
+
+      </div>
+    </section>
+      <!-- Technichal Skills Section -->
+        <section class="home" id="skills">
+      <h2>Technical Skills</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <img src="assets/images/div.png" alt="Code Icon">
+          <h3>Programming Languages</h3>
+          <p>C, C++, Java, Python, JavaScript, Kotlin</p>
+        </div>
+
+        <div class="skill-card">
+          <img src="assets/images/gear.png" alt="Tools Icon">
+          <h3>Tools & Operating Systems</h3>
+          <p>Git, VS Code, Android Studio, MySQL, Figma, AutoCAD, Autodesk, Maya</p>
+        </div>
+
+        <div class="skill-card">
+          <img src="assets/images/structure.png" alt="Frameworks Icon">
+          <h3>Libraries & Frameworks</h3>
+          <p>React, Pandas, scikit-learn</p>
+        </div>
+
+        <div class="skill-card">
+          <img src="assets/images/web.png" alt="Web Icon">
+          <h3>Web Development</h3>
+          <p>HTML, CSS, JavaScript, ReactJS, NodeJS, ExpressJS, MongoDB</p>
+        </div>
+
+      </div>
+    </section>
+
+
+  <!-- Contact Section -->
+    <section class="home" id="contact">
+      <h2>Contact Me</h2>
+      <div class="contact-card">
+        <p>📧 <strong>Email:</strong> <a href="mailto:vanshikabhardwaj2110@gmail.com">vanshikabhardwaj2110@gmail.com</a></p>
+        <p>🔗 <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/vanshika" target="_blank">linkedin.com/in/vanshika</a></p>
+        <p>💻 <strong>GitHub:</strong> <a href="https://github.com/vanshikabhardwaj" target="_blank">github.com/vanshikabhardwaj</a></p>
+      </div>
+    </section>
+
+</main>
+<script src="script.js"></script>
+
+</body>
+</html>
