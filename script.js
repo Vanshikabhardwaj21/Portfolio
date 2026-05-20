@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function type() {
     if (index < text.length) {
-      typewriter.textContent += text.charAt(index);
+      typewriter.innerHTML += text.charAt(index);
       index++;
       setTimeout(type, 100); // typing speed
     }
