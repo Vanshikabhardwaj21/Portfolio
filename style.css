@@ -186,7 +186,8 @@ body {
 }
 
 .home-image img {
-  width: 320px;
+  width: 200px!important;
+  padding-top: 10px;
   max-width: 100%;
   height: auto;
   object-fit: contain;
@@ -577,7 +578,13 @@ section {
   height: 100%;
   overflow: hidden;
   z-index: -1;
-  background: linear-gradient(135deg, #0f0f2d, #16163f);
+  background:
+linear-gradient(
+135deg,
+#050510 0%,
+#0b0b1f 40%,
+#111133 100%
+);
 }
 
 /* Floating Circles */
@@ -790,5 +797,128 @@ h3 {
   .sidebar {
     width: 70%;
     max-width: 280px;
+  }
+}
+
+
+
+
+
+
+/* ================================= */
+/* EXPERIENCE SECTION */
+/* ================================= */
+
+#experience {
+  padding-top: 2rem;
+}
+
+/* Experience Container */
+.experience-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 2rem;
+  width: 100%;
+}
+
+/* Experience Card */
+.experience-card {
+  background-color: #1e1e3f;
+  padding: 1.8rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(162, 112, 243, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+}
+
+/* Hover Effect */
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(162, 112, 243, 0.25);
+}
+
+/* Experience Heading */
+.experience-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #a270f3;
+}
+
+/* Company Name */
+.experience-card h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+/* Experience Date */
+.experience-card .experience-date {
+  font-size: 0.85rem;
+  color: #ccc;
+  font-style: italic;
+}
+
+/* Experience Role */
+.experience-card .experience-role {
+  color: #a270f3;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Experience Description */
+.experience-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+/* Experience Responsibilities */
+.experience-card ul {
+  padding-left: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.experience-card ul li {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  list-style: disc;
+  color: #e0e0e0;
+}
+
+/* Technologies Used */
+.experience-card .experience-tech {
+  margin-top: 1rem;
+  color: #ccc;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.experience-card .experience-tech strong {
+  color: #a270f3;
+}
+
+/* Experience Header */
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .experience-card {
+    padding: 1.2rem;
+  }
+
+  .experience-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .experience-card h3 {
+    font-size: 1.2rem;
   }
 }
